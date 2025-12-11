@@ -1,0 +1,7 @@
+{
+  "name": "CapCut Lite AI",
+  "description": "A web-based video editor allowing users to combine clips, add audio, overlay text, and generate AI ending scenes using Gemini Veo.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
